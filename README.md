@@ -1,16 +1,26 @@
-## Hi there 👋
+# Hi, I'm Disha Sharma
 
-<!--
-**dishasharma14/dishasharma14** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+B.Tech Computer Science Student
 
-Here are some ideas to get you started:
+## Skills
+- Python
+- Java
+- SQL
+- HTML
+- CSS
+- Artificial Intelligence
+- Machine Learning
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Currently Learning
+- Java
+- Data Structures & Algorithms
+- Web Development
+
+## Projects
+- AI-Based Resume Screening and ATS Score Prediction
+- Tuberculosis Detection Using Deep Learning
+
+## Career Interests
+- Software Development
+- Web Development
+- Artificial Intelligence
